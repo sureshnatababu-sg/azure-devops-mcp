@@ -1,0 +1,21 @@
+{
+  "name": "azure-devops-mcp",
+  "version": "0.1.0",
+  "description": "Read-only MCP server exposing Azure DevOps over Streamable HTTP",
+  "type": "module",
+  "main": "src/index.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "azure-devops-node-api": "^14.1.0",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "zod": "^3.23.8"
+  }
+}

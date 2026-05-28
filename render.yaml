@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: azure-devops-mcp
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      # Optional default org URL. If omitted, every client MUST send
+      # X-Azure-DevOps-Org-Url on each request.
+      - key: AZURE_DEVOPS_ORG_URL
+        sync: false
